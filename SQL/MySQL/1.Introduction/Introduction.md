@@ -14,9 +14,6 @@ Data stored permanently 2 sytems:
 Database: Database is collection of data or structured data which is stored inside computer system.
 A database is a place where we store and organize data so that we can easily access, update, and manage it.
 
-
-A database is a place where we store and organize data so that we can easily access, update, and manage it.
-
 Advantage of database:
 
 1. DBMS provides better data security and privacy.
