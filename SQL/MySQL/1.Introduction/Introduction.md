@@ -31,7 +31,6 @@ Advantage of database:
 10. It provides scalability, flexibility, and SQL for data manipulation.
 
 
-            Database                                                      DBMS
-Database is a collection data (OR) database                  Database management system is software which
-collection of organized data stored inside                   provides tools to manage datababase
-computer system (HardDisk).                                 
+| Database | DBMS |
+|---|---|
+| Database is a collection of organized data stored inside a computer system. | DBMS is software that provides tools to manage databases. |
