@@ -15,6 +15,8 @@ Database: Database is collection of data or structured data which is stored insi
 
 A database is a place where we store and organize data so that we can easily access, update, and manage it.
 
+
+
 Advantage of database:
 
 1. DBMS provides better data security and privacy.
@@ -27,3 +29,9 @@ Advantage of database:
 8. It provides fast and efficient data retrieval.
 9. It supports concurrent access and atomicity.
 10. It provides scalability, flexibility, and SQL for data manipulation.
+
+
+            Database                                                      DBMS
+Database is a collection data (OR) database                  Database management system is software which
+collection of organized data stored inside                   provides tools to manage datababase
+computer system (HardDisk).                                 
