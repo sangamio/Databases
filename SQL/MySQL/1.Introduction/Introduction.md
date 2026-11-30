@@ -1,4 +1,4 @@
-## SQL
+# database
 
-SQL ( Structured Query Language) 
-this is lec 01 notes
+Every application or project requires persistence(saving data permanently) to keep its data safe even after closing the application or Shut down the system.
+Example: Saving user details, passwords, and student records in a database.
