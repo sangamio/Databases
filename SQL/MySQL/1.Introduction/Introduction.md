@@ -33,6 +33,5 @@ Advantage of database:
 
 | Database | DBMS |
 |---|---|
-| Database is a collection of organized data stored
-inside a computer system. | DBMS is software that provides tools to manage databases. |
+| Database is a collection of organized data stored inside a computer system. | DBMS is software that provides tools to manage databases. |
 |Ex. student, customer | MySQL, Oracle |
