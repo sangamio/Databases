@@ -37,8 +37,9 @@ Advantage of database:
 |Ex. student, customer | MySQL, Oracle |
 
 
-Relational vs Non-Relational Databases
 
-Relational Database
+#Relational vs Non-Relational Databases
+
+#Relational Database
 
 -In relational database data is organized in the form of row and columns. This collection of rows and columns is tables (OR) in relational database data is represented in the form of tables.
