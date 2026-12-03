@@ -5,6 +5,12 @@ Every application or project requires persistence(saving data permanently) to ke
 
 Example: Saving user details, passwords, and student records in a database.
 
+## what is SQL?
+SQL is the standard language for dealing with Relational Databases.
+
+SQL is used to insert, search, update, and delete database records.
+
+
 
 Data stored permanently 2 sytems:
 1. File
@@ -43,3 +49,5 @@ Advantage of database:
 #Relational Database
 
 -In relational database data is organized in the form of row and columns. This collection of rows and columns is tables (OR) in relational database data is represented in the form of tables.
+
+
