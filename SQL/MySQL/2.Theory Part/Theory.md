@@ -23,13 +23,17 @@ These commands are classified into different categories:(SQL sub languages)
 1. DDL (Data Definition Language)
 
     a. CREATE
+
     b. ALTER
+
     c. DROP
 
 2. DML (Data Manipulation Language)
 
     a. INSERT
+
     b. UPDATE
+
     c. DELETE
 
 3. DRL/DQL (Data Retrieval Language/Data Query Language)
@@ -39,11 +43,13 @@ These commands are classified into different categories:(SQL sub languages)
 4. DCL (Data Control Language)
 
     a. GRANT
+
     b. REVOKE
 
 5. TCL (Transaction Control Language)
 
     a. COMMIT
+    
     b. ROLLBACK
 
 Every Database software provides its own commands.
