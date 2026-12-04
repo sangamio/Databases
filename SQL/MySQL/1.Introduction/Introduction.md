@@ -1,5 +1,6 @@
 ## What is SQL?
 SQL is the standard language for dealing with Relational Databases.
+
 SQL is used to insert, search, update, and delete database records.
 
 
@@ -42,10 +43,37 @@ Advantage of database:
 
 
 
-#Relational vs Non-Relational Databases
+# Relational vs Non-Relational Databases
 
 #Relational Database
 
--In relational database data is organized in the form of row and columns. This collection of rows and columns is tables (OR) in relational database data is represented in the form of tables.
+A relational database stores data in tables (rows and columns). it is used for structured data, meaning data that follows a fixed format.
+
+Examples of RDBMS (Relational Database Management Systems):
+
+MySQL
+Oracle
+SQL Server
+PostgreSQL
+SQLite
 
 
+
+Non-Relational Database
+
+A non-relational database does not store data in tables (rows and columns). Each type has its own format or structure. It is used for unstructured data, meaning data that has no fixed format.
+
+Examples of Non-Relational Database Management Systems:
+
+MongoDB: document-based (stores data as JSON-like documents)
+Redis: key-value pair (stores data as a key with its value)
+
+
+# Difference Between Relational and Non-Relational Database
+
+| Relational Database | Non-Relational Database |
+|---|---|
+| Data is stored in table format (rows and columns) | Data is not stored in rows and columns |
+| Used for storing **structured data** | Used for storing **unstructured data** |
+| Data is manipulated using **SQL** (SQL-based) | Also called **NoSQL**; uses methods or functions to manipulate data |
+| **Example:** MySQL | **Example:** MongoDB |
