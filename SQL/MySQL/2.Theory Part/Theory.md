@@ -58,6 +58,10 @@ Every Database software provides its own commands.
 #DDL - it is used for managing database and database objects.
 
 
+
+
+
+
 Q. How to create database?
 
 syntax: create database <database_name>;
