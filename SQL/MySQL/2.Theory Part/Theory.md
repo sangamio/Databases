@@ -49,7 +49,10 @@ These commands are classified into different categories:(SQL sub languages)
 5. TCL (Transaction Control Language)
 
     a. COMMIT
-    
+
     b. ROLLBACK
 
 Every Database software provides its own commands.
+
+
+# DDL - it is used for managing database and database objects.

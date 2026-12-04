@@ -47,7 +47,7 @@ Advantage of database:
 
 #Relational Database
 
-A relational database stores data in tables (rows and columns). it is used for structured data, meaning data that follows a fixed format.
+A relational database stores data in tables (rows and columns). 
 
 Examples of RDBMS (Relational Database Management Systems):
 
@@ -61,7 +61,7 @@ SQLite
 
 Non-Relational Database
 
-A non-relational database does not store data in tables (rows and columns). Each type has its own format or structure. It is used for unstructured data, meaning data that has no fixed format.
+A non-relational database does not store data in tables.
 
 Examples of Non-Relational Database Management Systems:
 
