@@ -52,20 +52,25 @@ A relational database stores data in tables (rows and columns).
 Examples of RDBMS (Relational Database Management Systems):
 
 MySQL
+
 Oracle
+
 SQL Server
+
 PostgreSQL
+
 SQLite
 
 
 
-Non-Relational Database
+#Non-Relational Database
 
 A non-relational database does not store data in tables.
 
 Examples of Non-Relational Database Management Systems:
 
 MongoDB: document-based (stores data as JSON-like documents)
+
 Redis: key-value pair (stores data as a key with its value)
 
 
