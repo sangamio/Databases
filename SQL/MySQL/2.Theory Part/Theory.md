@@ -1,4 +1,4 @@
-## History of SQL 
+# History of SQL 
 
 1970: Edgar F. Codd (IBM) proposed the relational model of data, which is the base of SQL.
 
@@ -16,7 +16,7 @@ Today: SQL keeps getting updated (SQL:1999, SQL:2003, SQL:2016, etc.) and is sti
 
 
 
-# SQL is non procedural language which provides set of command to perform operations on database.
+## SQL is non procedural language which provides set of command to perform operations on database.
 
 These commands are classified into different categories:(SQL sub languages)
 
