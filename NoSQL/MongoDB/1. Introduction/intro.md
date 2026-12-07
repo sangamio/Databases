@@ -4,6 +4,7 @@ NoSQL - Not Only SQL
 Traditional database required SQL to manipulate data because in traditional databases like mysql, oracle, sql server data is organized in table format (rows and columns).
 
 SQL-> Database-> table->rows and columns
+
 NoSQL-> Database-> collection-> documents
 
 
