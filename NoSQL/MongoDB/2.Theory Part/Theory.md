@@ -1,4 +1,12 @@
-## mongodb
+## History
+
+MongoDB was created in 2007 by Dwight Merriman, Eliot Horowitz, and Kevin Ryan to solve the scaling limits of traditional relational databases 
+
+they faced at DoubleClic
+
+
+
+# mongodb
 
 Mongodb is no SQL database management system.
 
@@ -19,3 +27,5 @@ In relational database management system data is organized in table format, whic
 3. Large set of data in different types
 
 4.	Flexible data storage
+
+
