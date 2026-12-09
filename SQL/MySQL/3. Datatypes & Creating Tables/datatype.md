@@ -7,7 +7,8 @@
 
 
 
-1.	Numeric Data types 
+
+--- Numeric Data types 
 
 a.	Integer data types
 
