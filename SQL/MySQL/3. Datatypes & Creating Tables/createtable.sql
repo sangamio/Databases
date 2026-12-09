@@ -76,3 +76,13 @@ mysql> describe person;
 | gender | enum('M','F') | YES  |     | NULL    |       |
 +--------+---------------+------+-----+---------+-------+
 1 row in set (0.01 sec)
+
+mysql> create table account(acctype enum('saving','current'));
+
+
+mysql> desc account;
++---------+--------------------------+------+-----+---------+-------+
+| Field   | Type                     | Null | Key | Default | Extra |
++---------+--------------------------+------+-----+---------+-------+
+| acctype | enum('saving','current') | YES  |     | NULL    |       |
++---------+--------------------------+------+-----+---------+-------+
