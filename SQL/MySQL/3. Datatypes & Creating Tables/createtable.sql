@@ -50,3 +50,29 @@ mysql> desc table3;
 | col4  | varchar(50) | YES  |     | NULL    |       |
 +-------+-------------+------+-----+---------+-------+
 4 rows in set (0.00 sec)
+
+
+
+mysql> create table table4(col1 boolean);
+Query OK, 0 rows affected (0.03 sec)
+
+mysql> desc table4;
++-------+------------+------+-----+---------+-------+
+| Field | Type       | Null | Key | Default | Extra |
++-------+------------+------+-----+---------+-------+
+| col1  | tinyint(1) | YES  |     | NULL    |       |
++-------+------------+------+-----+---------+-------+
+1 row in set (0.00 sec)
+
+
+
+mysql> create table person(gender enum('M','F'));
+Query OK, 0 rows affected (0.03 sec)
+
+mysql> describe person;
++--------+---------------+------+-----+---------+-------+
+| Field  | Type          | Null | Key | Default | Extra |
++--------+---------------+------+-----+---------+-------+
+| gender | enum('M','F') | YES  |     | NULL    |       |
++--------+---------------+------+-----+---------+-------+
+1 row in set (0.01 sec)
