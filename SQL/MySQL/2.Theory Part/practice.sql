@@ -15,5 +15,13 @@ show databases;
 | world              |
 +--------------------+
 
+ 
+
+ mysql> use nit;
+Database changed
+
+mysql> show tables;
+Empty set (0.03 sec)
+
 
 
