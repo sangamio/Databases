@@ -1,8 +1,10 @@
 
 
-create database nit;
 
-show databases;
+mysql> create database nit;
+Query OK, 1 row affected (0.01 sec)
+
+mysql> show databases;
 +--------------------+
 | Database           |
 +--------------------+
@@ -14,14 +16,11 @@ show databases;
 | sys                |
 | world              |
 +--------------------+
+7 rows in set (0.00 sec)
 
- 
-
- mysql> use nit;
+mysql> use nit;
 Database changed
+
 
 mysql> show tables;
 Empty set (0.03 sec)
-
-
-
