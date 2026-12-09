@@ -1,9 +1,19 @@
 
 
-
--- Create database college1;
-
--- use college1;
-
+create database nit;
 
 show databases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| nit                |
+| performance_schema |
+| sakila             |
+| sys                |
+| world              |
++--------------------+
+
+
+
