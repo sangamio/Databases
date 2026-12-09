@@ -21,3 +21,16 @@ mysql> describe table1;
 | col5  | bigint    | YES  |     | NULL    |       |
 +-------+-----------+------+-----+---------+-------+
 5 rows in set (0.01 sec)
+
+
+mysql> create table table2(col1 float, col2 double, col3 decimal(6,2));
+
+
+mysql> desc table2;
++-------+--------------+------+-----+---------+-------+
+| Field | Type         | Null | Key | Default | Extra |
++-------+--------------+------+-----+---------+-------+
+| col1  | float        | YES  |     | NULL    |       |
+| col2  | double       | YES  |     | NULL    |       |
+| col3  | decimal(6,2) | YES  |     | NULL    |       |
++-------+--------------+------+-----+---------+-------+
