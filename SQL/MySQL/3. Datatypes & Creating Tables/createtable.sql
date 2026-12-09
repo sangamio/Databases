@@ -34,3 +34,19 @@ mysql> desc table2;
 | col2  | double       | YES  |     | NULL    |       |
 | col3  | decimal(6,2) | YES  |     | NULL    |       |
 +-------+--------------+------+-----+---------+-------+
+
+
+
+mysql> create table table3(col1 char(10),col2 char, col3 varchar(20),col4 varchar(50));
+Query OK, 0 rows affected (0.04 sec)
+
+mysql> desc table3;
++-------+-------------+------+-----+---------+-------+
+| Field | Type        | Null | Key | Default | Extra |
++-------+-------------+------+-----+---------+-------+
+| col1  | char(10)    | YES  |     | NULL    |       |
+| col2  | char(1)     | YES  |     | NULL    |       |
+| col3  | varchar(20) | YES  |     | NULL    |       |
+| col4  | varchar(50) | YES  |     | NULL    |       |
++-------+-------------+------+-----+---------+-------+
+4 rows in set (0.00 sec)
