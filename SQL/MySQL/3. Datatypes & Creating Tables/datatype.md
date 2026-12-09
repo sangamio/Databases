@@ -3,7 +3,7 @@
 
 1.	Numeric Data types 
 2.  Date and Time Data types
-3.  String Date types                      
+3.  Character/String Date types                      
 
 
 
@@ -33,3 +33,13 @@ b.	Decimal/float data types
 | `Float` | 4 bytes |
 | `Double` | 8 bytes |
 | `Decimal(M,P)` | `Decimal(8,2)` |
+
+
+## --- Character/String Date types   
+
+| Data Type | Description |
+| --- | --- |
+| `CHAR` / `CHAR(size)` | Fixed-length . `size` represents the number of characters held by the column (Range: `0` to `255`). |
+| `VARCHAR` / `VARCHAR(size)` | Variable-length . `size` represents the maximum number of characters held by the column (Range: `0` to `65,535`). |
+| `LONGTEXT` | Maximum size up to `4 GB` of text characters. |
+
