@@ -63,5 +63,7 @@ It data type uses i.e. TINYINT for Store  Boolean values (TRUE/FALSE).
 It represent more than one value.
 
 
+## --- Set Data type
 
+define- set of value.
 
