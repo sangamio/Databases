@@ -43,3 +43,12 @@ b.	Decimal/float data types
 | `VARCHAR` / `VARCHAR(size)` | Variable-length . `size` represents the maximum number of characters held by the column (Range: `0` to `65,535`). |
 | `LONGTEXT` | Maximum size up to `4 GB` of text characters. |
 
+
+## --- Date and Time Data types
+
+| Data Type | Description |
+| --- | --- |
+| `DATE` | Allocates memory for date. Represented in `'YYYY-MM-DD'`. |
+| `TIME` | Allocates memory for time. Represented in `'HH:MM:SS'`. |
+| `DATETIME` | Allocates memory for date and time in `'YYYY-MM-DD HH:MM:SS'`. |
+| `YEAR` | Allocates memory for year. Allows a 4-digit year. |
