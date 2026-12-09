@@ -29,6 +29,7 @@ b.	Decimal/float data types
 -- Decimal/Float datatypes:
 
 | Data type | Size |
-| `FLOAT` | 4 bytes |
-| `DOUBLE` | 8 bytes |
-| `DECIMAL(M,P)` | `DECIMAL(8,2)` *(Example — variable storage)* |
+| --- | --- |
+| `Float` | 4 bytes |
+| `Double` | 8 bytes |
+| `Decimal(M,P)` | `Decimal(8,2)` |
