@@ -52,3 +52,16 @@ b.	Decimal/float data types
 | `TIME` | Allocates memory for time. Represented in `'HH:MM:SS'`. |
 | `DATETIME` | Allocates memory for date and time in `'YYYY-MM-DD HH:MM:SS'`. |
 | `YEAR` | Allocates memory for year. Allows a 4-digit year. |
+
+## --- BOOLEAN/BOOL
+
+It data type uses i.e. TINYINT for Store  Boolean values (TRUE/FALSE).
+
+
+## --- ENUM Data type
+
+It represent more than one value.
+
+
+
+
