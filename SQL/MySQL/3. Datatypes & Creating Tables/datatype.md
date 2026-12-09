@@ -1,7 +1,13 @@
 
 # Data Types
 
-1.	Numeric Data type                       
+1.	Numeric Data types 
+2.  Date and Time Data types
+3.  String Date types                      
+
+
+
+1.	Numeric Data types 
 
 a.	Integer data types
 
