@@ -13,3 +13,16 @@
 a.	Integer data types
 
 b.	Decimal/float data types
+
+
+
+-- integer data types: 
+
+| Data Type | Size | Range / Description |
+| :--- | :--- | :--- |
+| `TINYINT` | 1 Byte | Small integer (Range: `-128` to `+127`) |
+| `SMALLINT` | 2 Bytes | Range: `-32,768` to `+32,767` |
+| `MEDIUMINT` | 3 Bytes | Medium-sized integer |
+| `INT` / `INTEGER` | 4 Bytes | Standard integer |
+| `BIGINT` | 8 Bytes | Large integer |
+
