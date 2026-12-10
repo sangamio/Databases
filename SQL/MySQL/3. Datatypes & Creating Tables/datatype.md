@@ -67,3 +67,13 @@ It represent more than one value.
 
 define- set of value.
 
+
+## --- Blob (binary large objects)
+
+It store images,audio, video. A table is created one column. 
+
+## --- Clob (character large objects)
+
+It store documents or text files.
+
+

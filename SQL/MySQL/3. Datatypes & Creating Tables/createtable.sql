@@ -86,3 +86,15 @@ mysql> desc account;
 +---------+--------------------------+------+-----+---------+-------+
 | acctype | enum('saving','current') | YES  |     | NULL    |       |
 +---------+--------------------------+------+-----+---------+-------+
+
+
+mysql> create table student(course set('java','.net','python'));
+Query OK, 0 rows affected (0.08 sec)
+
+mysql> desc student;
++--------+-----------------------------+------+-----+---------+-------+
+| Field  | Type                        | Null | Key | Default | Extra |
++--------+-----------------------------+------+-----+---------+-------+
+| course | set('java','.net','python') | YES  |     | NULL    |       |
++--------+-----------------------------+------+-----+---------+-------+
+1 row in set (0.03 sec)
