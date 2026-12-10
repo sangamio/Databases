@@ -30,3 +30,17 @@ mysql> select * from product;
 |    1 | mouse |    5 | 100.00 | 2026-12-10 |
 +------+-------+------+--------+------------+
 1 row in set (0.01 sec)
+
+
+
+mysql> insert into product values(2,'keyboard',6,2500.50,'2026-12-10');
+Query OK, 1 row affected (0.01 sec)
+
+mysql> select * from product;
++------+----------+------+---------+------------+
+| id   | pname    | qty  | price   | mfg_date   |
++------+----------+------+---------+------------+
+|    1 | mouse    |    5 |  100.00 | 2026-12-10 |
+|    2 | keyboard |    6 | 2500.50 | 2026-12-10 |
++------+----------+------+---------+------------+
+2 rows in set (0.00 sec)
