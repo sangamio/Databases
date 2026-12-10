@@ -98,3 +98,18 @@ mysql> desc student;
 | course | set('java','.net','python') | YES  |     | NULL    |       |
 +--------+-----------------------------+------+-----+---------+-------+
 1 row in set (0.03 sec)
+
+
+mysql> show tables;
++---------------+
+| Tables_in_nit |
++---------------+
+| account       |
+| person        |
+| student       |
+| table1        |
+| table2        |
+| table3        |
+| table4        |
++---------------+
+8 rows in set (0.04 sec)
