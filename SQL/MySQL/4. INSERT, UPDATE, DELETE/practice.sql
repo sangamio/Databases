@@ -44,3 +44,84 @@ mysql> select * from product;
 |    2 | keyboard |    6 | 2500.50 | 2026-12-10 |
 +------+----------+------+---------+------------+
 2 rows in set (0.00 sec)
+
+
+mysql> create table  person1(name varchar(20),age tinyint,
+    -> gender enum ('m','f'),
+    -> city varchar(15));
+Query OK, 0 rows affected (0.04 sec)
+
+mysql> desc person1;
++--------+---------------+------+-----+---------+-------+
+| Field  | Type          | Null | Key | Default | Extra |
++--------+---------------+------+-----+---------+-------+
+| name   | varchar(20)   | YES  |     | NULL    |       |
+| age    | tinyint       | YES  |     | NULL    |       |
+| gender | enum('m','f') | YES  |     | NULL    |       |
+| city   | varchar(15)   | YES  |     | NULL    |       |
++--------+---------------+------+-----+---------+-------+
+4 rows in set (0.05 sec)
+
+
+
+mysql> insert into person1(name,age,gender) values('sangam',50,'m');
+Query OK, 1 row affected (0.02 sec)
+
+mysql> select * from person1;
++--------+------+--------+------+
+| name   | age  | gender | city |
++--------+------+--------+------+
+| sangam |   50 | m      | NULL |
++--------+------+--------+------+
+1 row in set (0.00 sec)
+
+
+
+mysql> insert into person1(name,age) values('sangam',50);
+Query OK, 1 row affected (0.01 sec)
+
+mysql> select * from person1;
++--------+------+--------+------+
+| name   | age  | gender | city |
++--------+------+--------+------+
+| sangam |   50 | m      | NULL |
+| sangam |   50 | NULL   | NULL |
++--------+------+--------+------+
+2 rows in set (0.01 sec)
+
+
+
+mysql> insert into person1(name,city) values('sangam','hyd'),('raj','pune'),('krishna','chennai');
+Query OK, 3 rows affected (0.01 sec)
+Records: 3  Duplicates: 0  Warnings: 0
+
+
+mysql> select * from person1;
++---------+------+--------+---------+
+| name    | age  | gender | city    |
++---------+------+--------+---------+
+| sangam  |   50 | m      | NULL    |
+| sangam  |   50 | NULL   | NULL    |
+| sangam  | NULL | NULL   | hyd     |
+| raj     | NULL | NULL   | pune    |
+| krishna | NULL | NULL   | chennai |
++---------+------+--------+---------+
+5 rows in set (0.00 sec)
+
+
+
+mysql> insert into t1 values(1),(2),(3),(4),(5);
+Query OK, 5 rows affected (0.01 sec)
+Records: 5  Duplicates: 0  Warnings: 0
+
+mysql> select * from t1;
++------+
+| col1 |
++------+
+|    1 |
+|    2 |
+|    3 |
+|    4 |
+|    5 |
++------+
+5 rows in set (0.00 sec)
