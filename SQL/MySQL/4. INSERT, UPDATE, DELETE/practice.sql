@@ -125,3 +125,20 @@ mysql> select * from t1;
 |    5 |
 +------+
 5 rows in set (0.00 sec)
+
+
+mysql> show tables;
++---------------+
+| Tables_in_nit |
++---------------+
+| account       |
+| person        |
+| person1       |
+| product       |
+| student       |
+| t1            |
+| table1        |
+| table2        |
+| table3        |
+| table4        |
++---------------+
