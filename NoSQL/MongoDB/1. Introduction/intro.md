@@ -11,7 +11,21 @@ NoSQL-> Database-> collection-> documents
 
 Types of No SQL Databases
 1.	Key-Value based database
+
+Example: redis, Amazon Dynamo DB,…
+
 2.	Document based database
+
+Example:MongoDB (and cloud services like Amazon DocumentDB)
+        Google Cloud Firestore
+        Couchbase and CouchDB
+        Microsoft Azure Cosmos DB  
+
 3.	Column family database
-4.	Graph database
+
+Example: ClickHouse, Amazon Redshift, Google BigQuery, and Snowflake.
+
+4.	Graph database    
+
+Example: Neo4J
 
