@@ -19,3 +19,11 @@ This method used inserting one document.
 ### --- insert many ---
 
 This method used insert more than one document.
+
+
+### --- Reading documents from collection ---
+
+1.	find()
+
+2.	findOne()
+
