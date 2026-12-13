@@ -1,4 +1,4 @@
-### --- MongoDB Comparison Query Operators
+### --- MongoDB Comparison Query Operators(relational)
 
 | Operator | Meaning |
 | :--- | :--- |
