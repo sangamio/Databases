@@ -1,6 +1,7 @@
-### ---MongoDB Comparison Query Operators
+### --- MongoDB Comparison Query Operators
 
 | Operator | Meaning |
+| :--- | :--- |
 | `$gt` | Greater than |
 | `$lt` | Less than |
 | `$gte` | Greater than or equal |
