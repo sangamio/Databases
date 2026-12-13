@@ -10,3 +10,14 @@
 | `$ne` | Not Equal |
 | `$in` | Searching given value in collection of values / Membership testing |
 | `$nin` | Reverse of `$in` operator; used to exclude given values from a collection |
+
+
+
+### --- MongoDB Logical Query Operators
+
+| Operator | Meaning |
+| :--- | :--- |
+| `$and` | And operator |
+| `$or` | Or operator |
+| `$not` | Not operator |
+| `$nor` | Not or |
