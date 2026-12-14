@@ -253,3 +253,61 @@ db.employee.find()
 
 # replace one()
 
+db.employee.replaceOne({'empno':1},{'empno':1,'ename':'naresh','job':'manager','sal':45000,'deptno':10})
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+db.employee.find({'empno':1})
+{
+  _id: ObjectId('6b1eda1a422af680b47a5d22'),
+  empno: 1,
+  ename: 'naresh',
+  job: 'manager',
+  sal: 45000,
+  deptno: 10
+}
+
+# delete one()
+db.employee.deleteOne({'empno':8})
+{
+  acknowledged: true,
+  deletedCount: 0
+}
+db.employee.find()
+{
+  _id: ObjectId('6b1eda1a422af680b47a5d22'),
+  empno: 1,
+  ename: 'naresh',
+  job: 'manager',
+  sal: 45000,
+  deptno: 10
+}
+{
+  _id: ObjectId('6b1eda35422af680b47a5d23'),
+  empno: 2,
+  ename: 'suresh',
+  job: 'clerk',
+  deptno: 10,
+  sal: 40000
+}
+{
+  _id: ObjectId('6b1ef1ed7c3cdc37ed91df3e'),
+  empno: 3,
+  ename: 'ramesh',
+  job: 'hr',
+  sal: 30000,
+  deptno: 20
+}
+
+# deleteMany()
+
+db.employee.deleteMany({})
+{
+  acknowledged: true,
+  deletedCount: 3
+}
+db.employee.find()
