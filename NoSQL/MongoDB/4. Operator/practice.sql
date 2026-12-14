@@ -180,5 +180,3 @@ db.employee.find({'$or':[{'deptno':10},{'job':'clerk'}]})
   deptno: 10,
   sal: 35000
 }
-db530pm
-

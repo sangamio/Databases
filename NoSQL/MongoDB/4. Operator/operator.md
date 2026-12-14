@@ -23,3 +23,10 @@
 | `$nor` | Not or |
 
 
+
+
+### --- Field Operator
+
+1.	$set,
+2.	$unset
+
