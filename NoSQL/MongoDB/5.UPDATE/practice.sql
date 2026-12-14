@@ -311,3 +311,52 @@ db.employee.deleteMany({})
   deletedCount: 3
 }
 db.employee.find()
+
+
+
+# bulkWrite()
+
+db.employee.bulkWrite([{insertOne:{'document':{'empno':1,'ename':'naresh'}}}])
+{
+  acknowledged: true,
+  insertedCount: 1,
+  insertedIds: {
+    '0': ObjectId('6b203097b03d69fcc3354bb2')
+  },
+  matchedCount: 0,
+  modifiedCount: 0,
+  deletedCount: 0,
+  upsertedCount: 0,
+  upsertedIds: {}
+}
+
+db.student.bulkWrite([{insertOne:{'document':{'rollno':4,'name':'kiran'}}},{deleteOne:{'filter':{'rollno':1}}}])
+{
+  acknowledged: true,
+  insertedCount: 1,
+  insertedIds: {
+    '0': ObjectId('6b2031cfb03d69fcc3354bb4')
+  },
+  matchedCount: 0,
+  modifiedCount: 0,
+  deletedCount: 1,
+  upsertedCount: 0,
+  upsertedIds: {}
+}
+
+
+
+db.student.bulkWrite([{insertOne:{'document':{'rollno':1,'name':'naresh'}}},{updateOne:{'filter':{'rollno':2},'update':{'$set':{'name':'kiran'}}}}])
+{
+  acknowledged: true,
+  insertedCount: 1,
+  insertedIds: {
+    '0': ObjectId('6b2033d2b03d69fcc3354bb7')
+  },
+  matchedCount: 0,
+  modifiedCount: 0,
+  deletedCount: 0,
+  upsertedCount: 0,
+  upsertedIds: {}
+}
+
