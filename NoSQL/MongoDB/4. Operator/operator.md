@@ -27,6 +27,11 @@
 
 ### --- Field Operator
 
-1.	$set,
+1.	$set
+
+[$set] adds a new field or updates an existing one.
+
 2.	$unset
+
+[$unset] deletes a specific field from a document.
 
