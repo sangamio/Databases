@@ -1,0 +1,13 @@
+## --- Integrity Constraints
+
+1. NOT NULL
+
+2. UNIQUE
+
+3. PRIMARY KEY
+
+4. FOREIGN KEY
+
+5. CHECK
+
+6. DEFAULT
